@@ -1,0 +1,63 @@
+:root {
+  /* greens  */
+  --green-50:  #f4faf6;  
+  --green-100: #e3f3ea;  
+  --green-300: #b7ddc5;  /* light accent */
+  --green-500: #7bbf94;  /* main accent */
+  --green-700: #4f7d62;  
+
+  /* Neutrals */
+  --bg-main:   #f8fafc;   /* page background */
+  --text-main: #1f2933;   /* main text */
+  --text-muted:#6b7280;   /* muted text */
+
+  /* buttons, links */
+  --accent:      #7bbf94;
+  --accent-dark: #4f7d62;
+}
+
+/* Global body styles */
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--accent);
+  border-color: var(--accent-dark);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--accent-dark);
+  border-color: var(--accent-dark);
+}
+
+/* Navbar & footer */
+.navbar-dark.bg-dark {
+  background: linear-gradient(90deg, var(--green-700), var(--green-500));
+}
+
+footer.bg-dark {
+  background-color: var(--green-700) !important;
+}
+
+/* Cards */
+.card {
+  border: none;
+  box-shadow: 0 6px 18px rgba(79, 125, 98, 0.12);
+}
+
+.card-title {
+  color: var(--green-700);
+}
+
+/* Hero section */
+.hero-section {
+  background: linear-gradient(135deg, var(--green-50), var(--green-100));
+  border-radius: 1.5rem;
+  padding: 3rem 2rem;
+  margin-top: 2rem;
+}
